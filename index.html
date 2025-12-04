@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tech Learner Blog</title>
+    <meta charset="UTF-8">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background-color: #555;
+            padding: 8px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 14px;
+        }
+        #container {
+            display: flex;
+            margin: 15px;
+        }
+        #main {
+            width: 70%;
+            padding: 10px;
+            background-color: white;
+        }
+        #sidebar {
+            width: 30%;
+            padding: 10px;
+            background-color: #fafafa;
+            border-left: 1px solid #ddd;
+        }
+        h1, h2, h3 {
+            color: #333;
+        }
+        .post {
+            border-bottom: 1px solid #ddd;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+        }
+        .tags span {
+            display: inline-block;
+            background-color: #eee;
+            padding: 2px 6px;
+            margin: 2px;
+            font-size: 12px;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #333;
+            color: white;
+            margin-top: 15px;
+            font-size: 13px;
+        }
+        .comment-box {
+            margin-top: 10px;
+            border: 1px solid #ddd;
+            padding: 8px;
+            background-color: #f9f9f9;
+        }
+        input, textarea, select {
+            width: 100%;
+            margin-bottom: 6px;
+            padding: 5px;
+            font-size: 13px;
+        }
+        label {
+            font-size: 13px;
+        }
+        button {
+            padding: 5px 10px;
+        }
+        ul {
+            padding-left: 18px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Tech Learner Blog</h1>
+    <p>Simple blogs about technology for beginners</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#tags">Tags</a>
+    <a href="#comments">Comments</a>
+</nav>
+
+<div id="container">
+
+    <!-- MAIN CONTENT -->
+    <div id="main">
+        <h2 id="home">Latest Posts</h2>
+
+        <div class="post">
+            <h3>What is Artificial Intelligence?</h3>
+            <p><b>Category:</b> Artificial Intelligence | <i>Posted on: 01 Dec 2025</i></p>
+            <p>
+                Artificial Intelligence (AI) means making computers do tasks that normally need human thinking.
+                For example: voice assistants, face recognition, and recommendation systems.
+            </p>
+            <p>
+                <strong>Example:</strong> When YouTube suggests videos to you, it uses AI.
+            </p>
+            <div class="tags">
+                <b>Tags:</b>
+                <span>AI</span>
+                <span>Beginner</span>
+                <span>Technology</span>
+            </div>
+        </div>
+
+        <div class="post">
+            <h3>Basics of Computer Networks</h3>
+            <p><b>Category:</b> Networking | <i>Posted on: 25 Nov 2025</i></p>
+            <p>
+                A computer network is a group of computers that are connected to share data.
+                Internet is the biggest network in the world.
+            </p>
+            <ul>
+                <li>LAN – Local Area Network</li>
+                <li>WAN – Wide Area Network</li>
+                <li>Wi-Fi – wireless network</li>
+            </ul>
+            <div class="tags">
+                <b>Tags:</b>
+                <span>Networks</span>
+                <span>Internet</span>
+            </div>
+        </div>
+
+        <!-- Commenting System (Demo) -->
+        <h2 id="comments">Leave a Comment</h2>
+        <div class="comment-box">
+            <form>
+                <label for="name">Name:</label>
+                <input id="name" type="text" placeholder="Enter your name">
+
+                <label for="post">Post:</label>
+                <select id="post">
+                    <option>What is Artificial Intelligence?</option>
+                    <option>Basics of Computer Networks</option>
+                </select>
+
+                <label for="comment">Comment:</label>
+                <textarea id="comment" rows="4" placeholder="Write your comment here"></textarea>
+
+                <button type="submit">Submit Comment (Demo)</button>
+            </form>
+            <p><small>*This is a sample comment form for project only.</small></p>
+        </div>
+    </div>
+
+    <!-- SIDEBAR -->
+    <div id="sidebar">
+        <h2 id="categories">Categories</h2>
+        <ul>
+            <li>Artificial Intelligence</li>
+            <li>Networking</li>
+            <li>Programming</li>
+            <li>Cyber Security</li>
+        </ul>
+
+        <h2 id="tags" style="margin-top:10px;">Tags</h2>
+        <p>ai, beginner, networks, internet, coding, tech</p>
+
+        <h3>About This Blog</h3>
+        <p>
+            This blog is made for students who are starting to learn technology.
+            Simple language, short posts, basic topics.
+        </p>
+
+        <h3>Contact</h3>
+        <p>Email: techlearner@example.com</p>
+    </div>
+
+</div>
+
+<footer>
+    &copy; 2025 Tech Learner Blog. All rights reserved.
+</footer>
+
+</body>
+</html>
